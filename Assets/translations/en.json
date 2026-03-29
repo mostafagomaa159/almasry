@@ -1,0 +1,12 @@
+{
+  "first_name": "First Name",
+  "last_name": "Last Name",
+  "phone": "Phone Number",
+  "email": "Email",
+  "password": "Password",
+  "create_account": "Create Account",
+  "login": "Login",
+  "password_rule_1": "At least 1 capital letter",
+  "password_rule_2": "At least one number",
+  "password_rule_3": "At least 8 characters long"
+}
