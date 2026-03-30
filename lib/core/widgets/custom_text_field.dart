@@ -7,6 +7,7 @@ class CustomTextField extends StatelessWidget {
   final bool isPassword;
   final Widget? suffixIcon;
   final TextInputType? keyboardType;
+  final String? Function(String?)? validator;
 
   const CustomTextField({
     super.key,
@@ -15,24 +16,32 @@ class CustomTextField extends StatelessWidget {
     this.isPassword = false,
     this.suffixIcon,
     this.keyboardType,
+    this.validator,
   });
 
   @override
   Widget build(BuildContext context) {
-    return TextField(
+    return TextFormField(
       controller: controller,
       obscureText: isPassword,
       keyboardType: keyboardType,
+      validator: validator,
       style: TextStyle(fontSize: 16.sp),
       decoration: InputDecoration(
         hintText: hint,
 
         enabledBorder: UnderlineInputBorder(
-          borderSide: BorderSide(color: Colors.grey, width: 1.w),
+          borderSide: BorderSide(
+            color: Colors.grey,
+            width: 1.w,
+          ),
         ),
 
         focusedBorder: UnderlineInputBorder(
-          borderSide: BorderSide(color: Colors.red, width: 1.5.w),
+          borderSide: BorderSide(
+            color: Colors.red,
+            width: 1.5.w,
+          ),
         ),
 
         suffixIcon: suffixIcon,
